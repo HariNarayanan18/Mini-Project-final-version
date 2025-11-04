@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Blog - AI & Machine Learning</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Blog Container -->
+  <div class="blog-container">
+    <!-- Blog Header -->
+    <header class="blog-header">
+      <h1 class="site-title">Tech Insights Blog</h1>
+      <p class="site-tagline">Exploring the World of AI and Technology</p>
+    </header>
+
+    <!-- Blog Post -->
+    <article class="blog-post">
+      <div class="post-header">
+        <h1 class="post-title">The Future of Natural Language Processing</h1>
+        <div class="post-meta">
+          <span class="author">By Dr. Sarah Johnson</span>
+          <span class="date">November 1, 2025</span>
+          <span class="read-time">5 min read</span>
+        </div>
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop" 
+           alt="AI Neural Network" 
+           class="post-image" />
+
+      <div class="post-content">
+        <p>Natural Language Processing (NLP) has revolutionized how we interact with technology. From virtual assistants to real-time translation, NLP continues to break barriers and create new possibilities for human-computer interaction.</p>
+
+        <h2>Understanding Modern NLP</h2>
+        <p>Recent advances in transformer architectures, particularly models like BERT and GPT, have dramatically improved our ability to understand and generate human language. These models can now comprehend context, sentiment, and even subtle nuances in communication that were previously challenging for machines.</p>
+
+        <h2>Applications in Real World</h2>
+        <p>Today's NLP systems power everything from content moderation to customer service chatbots. One particularly important application is toxic comment detection, which helps maintain healthy online communities by identifying and managing harmful content before it causes damage.</p>
+
+        <blockquote>
+          "The future of NLP lies not just in understanding language, but in understanding humanity through language." - Dr. Sarah Johnson
+        </blockquote>
+
+        <h2>The Road Ahead</h2>
+        <p>As we continue to develop more sophisticated models, the focus is shifting towards making AI systems more ethical, transparent, and beneficial for all users. The integration of emotion detection, multilingual support, and cultural sensitivity are just the beginning of what's possible.</p>
+
+        <p>What are your thoughts on the future of NLP? Share your views in the comments below!</p>
+      </div>
+    </article>
+
+    <!-- Comments Section -->
+    <section class="comments-section">
+      <h2 class="comments-title">Comments (<span id="commentCount">0</span>)</h2>
+      
+      <!-- Comment Input Area -->
+      <div class="comment-input-wrapper">
+        <div class="comment-input-box">
+          <textarea id="commentInput" 
+                    placeholder="Share your thoughts..."
+                    rows="4"></textarea>
+          <div class="input-actions">
+            <button id="sendBtn" class="send-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+              </svg>
+              Send Comment
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comments Display Area -->
+      <div id="commentsDisplay" class="comments-display">
+        <!-- Comments will be dynamically added here -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="empty-state">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        <p>No comments yet. Be the first to share your thoughts!</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="blog-footer">
+      <p>Toxic Comment Detection & Rephrasing</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
